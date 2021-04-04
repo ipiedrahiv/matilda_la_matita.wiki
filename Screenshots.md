@@ -4,7 +4,7 @@
 
 ## Página de inicio
 
-![Screenshot](https://drive.google.com/file/d/1SILdShnQ9AVtwP2mrwryslDYWOTzX-cq/view?usp=sharing)
+[[images/admin_home.png]]
 
 ## Crear semillas
 
