@@ -4,9 +4,7 @@
 
 ## Página de inicio
 
-x-special/nautilus-clipboard
-copy
-file:///home/ipiedrahiv/Pictures/Screenshot%20from%202021-04-04%2012-46-43.png
+![Screenshot](https://drive.google.com/file/d/1SILdShnQ9AVtwP2mrwryslDYWOTzX-cq/view?usp=sharing)
 
 ## Crear semillas
 
