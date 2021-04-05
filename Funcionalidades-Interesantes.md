@@ -2,7 +2,7 @@
 
 Esta funcionalidad hace que las diferentes semillas aparezcan en rojo si no hay stock de ellas.
 
-## Imprementado en:
+## Implementado en:
 
 - resources/views/seed/list.blade.php -- Lineas 17 a 27
 
@@ -10,19 +10,25 @@ Esta funcionalidad hace que las diferentes semillas aparezcan en rojo si no hay 
 
 Esta funcionalidad permite buscar entre las semillas disponibles por nombre, vendedor y precio.
 
-## Imprementado en:
+## Implementado en:
 
 - resources/views/seed/list.blade.php -- Lineas 12 a 16
-- app/Httpo/Controllers/SeedController.php -- Lineas 30 a 44
+- app/Http/Controllers/SeedController.php -- Líneas 30 a 44
 
 # PDF Invoice
 
 Esta funcionalidad le permite al cliente descargar una copia en PDF de su orden y factura.
 
-## Imprementado en:
+## Implementado en:
+- resources/views/order/download.blade.php -- Linea 20
+- public/js/script.js --Líneas 70 a 72
+- app/Httpo/Controllers/OrderController.php -- Líneas 30 a 38
 
 # XML Inventory
 
-Esta funcionalidad permite al administrador descargar una hoja de calculos con todas las semillas actualmente disponibles.
+Esta funcionalidad permite al administrador descargar una hoja de cálculos con todas las semillas actualmente disponibles.
 
-## Imprementado en:
+## Implementado en:
+- resources/views/admin/download.blade.php -- Linea 30
+- public/js/script.js --Lineas 74 a 77
+- app/Httpo/Controllers/AdminController.php -- Lineas 85 a 93
