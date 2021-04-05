@@ -21,7 +21,7 @@ Esta funcionalidad le permite al cliente descargar una copia en PDF de su orden 
 
 ## Implementado en:
 - resources/views/order/download.blade.php -- Linea 20
-- public/js/script.js --Líneas 70 a 72
+- public/js/script.js -- Líneas 70 a 72
 - app/Httpo/Controllers/OrderController.php -- Líneas 30 a 38
 
 # XML Inventory
