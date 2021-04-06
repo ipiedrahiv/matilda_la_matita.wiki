@@ -1,6 +1,6 @@
-# Code style
-* In Matilda la matita project we use a package for laravel code styling. For more information see : https://github.com/matt-allan/laravel-code-style
-* The package use the tool PHP CS Fixer with the default PSR-1, PSR-2 rules.  For more information see : https://github.com/FriendsOfPhp/PHP-CS-Fixer#usage
+# Estilo de codigo
+* En el proyecto Matilda la matita nosotros usamos un paquete para el estilo de código de laravel. Para mas información visitar : https://github.com/matt-allan/laravel-code-style
+* Este paquete utiliza la herramienta de PHP CS Fixer que por defecto tiene las reglas PSR-1 y PSR-2. Para más información visitar : https://github.com/FriendsOfPhp/PHP-CS-Fixer#usage
 
-## Code Development
-* Before making any changes we recommend to run the following command `vendor/bin/php-cs-fixer fix`. With the command it will check code style and format the change you make.
+## Desarrollo de código
+* Antes de hacer cualquier cambio recomendamos correr el siguiente comando `vendor/bin/php-cs-fixer fix`. Con este comando lo que se hará será verificar el estilo de código y formatearlo, después de esto ya se podrá subir los cambios.
