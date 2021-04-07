@@ -1,14 +1,15 @@
 # Welcome to the matilda_la_matita wiki!
 
-Equipo:
-- Santiago Santacruz
-- Isabel Piedrahita
+## Equipo:
 
-Matilda la matita:
+* Santiago Santacruz
+* Isabel Piedrahita
+
+## Matilda la matita:
 
 Proponemos crear una tienda virtual de semillas. En esta tienda se podrá comprar semillas y subir fotos de las plantas que ya hayan crecido.
 
-Enlaces:
+## Enlaces:
 
 * Entregable: https://github.com/ipiedrahiv/matilda_la_matita/wiki/Entregable
 
