@@ -32,3 +32,10 @@ Esta funcionalidad permite al administrador descargar una hoja de cálculos con 
 - resources/views/admin/download.blade.php -- Linea 30
 - public/js/script.js --Lineas 74 a 77
 - app/Httpo/Controllers/AdminController.php -- Lineas 85 a 93
+
+# 404 Error
+
+Esta funcionalidad permite redireccionar a una vista el si la dirección es errónea.
+
+## Implementado en:
+- resources/views/errors/404.blade.php
