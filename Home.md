@@ -4,4 +4,4 @@
 
 * Screenshots: https://github.com/ipiedrahiv/matilda_la_matita/wiki/Screenshots
 
-* Estilo de codigo : https://github.com/ipiedrahiv/matilda_la_matita/wiki/Matilda-project-code-style
+* Estilo de codigo : https://github.com/ipiedrahiv/matilda_la_matita/wiki/Estilo-de-c%C3%B3digo-Matilda-la-matita
