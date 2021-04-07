@@ -16,3 +16,7 @@ Disponible en: https://github.com/ipiedrahiv/matilda_la_matita/wiki/Diagrams
 # 4. Diagrama de arquitectura
 
 Disponible en: https://github.com/ipiedrahiv/matilda_la_matita/wiki/Diagrams
+
+# Notas Importantes
+
+* Se exportó la base de datos en dos formatos, .sql y .csv, ambos se encuentran en el repositorio, se llaman localhost.sql y localhost.csv respectivamente.
